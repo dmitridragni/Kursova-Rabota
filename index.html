@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SportNews</title>
+  <link rel="stylesheet" href="main.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body id="top" class="dark">
+
+  <header>
+    <div class="logo">
+      <i class="fa-solid fa-trophy"></i>
+      <strong>SportNews</strong>
+    </div>
+
+    <nav>
+      <ul>
+        <li><a href="#top" class="HomePage" id="homeBack"><i class="fa-solid fa-house"></i> Home </a></li>
+        <li>
+          <a href="#sports"> Sports ▾</a>
+          <ul>
+            <li><a href="#football" class="menu-link"><i class="fa-regular fa-futbol"></i> Football</a></li>
+            <li><a href="#basketball" class="menu-link"><i class="fas fa-basketball-ball"></i> Basketball</a></li>
+            <li><a href="#tennis" class="menu-link"><i class="fas fa-table-tennis"></i> Table Tennis</a></li>
+            <li><a href="#armwrestling" class="menu-link"><i class="fa-solid fa-hand-fist"></i> Armwrestling</a></li>
+          </ul>
+        </li>
+        <li><a href="#0"> Past News</a></li>
+        <li><a href="page 2 (scores)/scores.html" target="_blank">Scores</a></li>
+        <li><a href="page 3 (bets)/bet.html" target="_blank">Bet</a></li>
+        <li><button id="themeToggle">🌙</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- MAIN CONTENT BLOCKS -->
+  <div class="content-block" id="football">
+    <div class="news-card">
+      <img class="main-photo" src="photos/football1.jpg" alt="Football">
+      <div class="news-overlay">
+        <h3>Exciting Match Ends in Draw</h3>
+        <span class="news-date">15 Dec 2025</span>
+      </div>
+      <p class="news-fulltext">Main info about the match goes here. This will show in modal.</p>
+    </div>
+
+    <div class="description">
+      <h2>Football News</h2>
+      <p>Main Info About Football News</p>
+    </div>
+
+    <div class="small-photos">
+      <div class="photo-card news-card">
+        <img src="photos/football5.jpg" alt="Football 1">
+        <div class="news-overlay">
+          <h3>Messi scores a stunning free-kick</h3>
+          <span class="news-date">15 Dec 2025</span>
+        </div>
+        <p class="news-fulltext">Details of Messi's incredible goal in yesterday's match.</p>
+      </div>
+      <div class="photo-card news-card">
+        <img src="photos/football2.jpg" alt="Football 2">
+        <div class="news-overlay">
+          <h3>Manchester United signs new striker</h3>
+          <span class="news-date">14 Dec 2025</span>
+        </div>
+        <p class="news-fulltext">Manchester United officially announced a new signing for the striker position.</p>
+      </div>
+      <div class="photo-card news-card">
+        <img src="photos/football3.jpg" alt="Football 3">
+        <div class="news-overlay">
+          <h3>Champions League draw announced</h3>
+          <span class="news-date">13 Dec 2025</span>
+        </div>
+        <p class="news-fulltext">The Champions League draw has been announced with some exciting matchups.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="content-block" id="basketball">
+    <div class="news-card">
+      <img class="main-photo" src="photos/basketball.jpg" alt="Basketball">
+      <div class="news-overlay">
+        <h3>Biggest Rivalry Match Highlights</h3>
+        <span class="news-date">15 Dec 2025</span>
+      </div>
+      <p class="news-fulltext">Full coverage of the biggest rivalry in basketball with scores and commentary.</p>
+    </div>
+
+    <div class="description">
+      <h2>Basketball News</h2>
+      <p>Main Info about Basketball News</p>
+    </div>
+    <div class="small-photos">
+      <div class="photo-card news-card">
+        <img src="photos/basketball1.jpg" alt="Basketball 1">
+        <div class="news-overlay">
+          <h3>Lakers clinch playoff spot</h3>
+          <span class="news-date">15 Dec 2025</span>
+        </div>
+        <p class="news-fulltext">Lakers secure a spot in the playoffs after a thrilling win.</p>
+      </div>
+      <div class="photo-card news-card">
+        <img src="photos/basketball2.jpg" alt="Basketball 2">
+        <div class="news-overlay">
+          <h3>NBA All-Star rosters revealed</h3>
+          <span class="news-date">14 Dec 2025</span>
+        </div>
+        <p class="news-fulltext">The NBA officially announced the All-Star game rosters for this season.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="content-block" id="tennis">
+    <div class="news-card">
+      <img class="main-photo" src="photos/tabletennis1.jpg" alt="Tennis">
+      <div class="news-overlay">
+        <h3>Grand Slam Final Recap</h3>
+        <span class="news-date">15 Dec 2025</span>
+      </div>
+      <p class="news-fulltext">Highlights and analysis of the latest Grand Slam final match.</p>
+    </div>
+
+    <div class="description">
+      <h2>Tennis News</h2>
+      <p>Main Info about Table-tennis News</p>
+    </div>
+    <div class="small-photos">
+      <div class="photo-card news-card">
+        <img src="photos/tabletennis5.jpg" alt="Tennis 1">
+        <div class="news-overlay">
+          <h3>Federer announces farewell tour</h3>
+          <span class="news-date">15 Dec 2025</span>
+        </div>
+        <p class="news-fulltext">Federer will start his farewell tour next season, visiting multiple countries.</p>
+      </div>
+      <div class="photo-card news-card">
+        <img src="photos/tabletennis2.jpg" alt="Tennis 2">
+        <div class="news-overlay">
+          <h3>Wimbledon qualifiers underway</h3>
+          <span class="news-date">14 Dec 2025</span>
+        </div>
+        <p class="news-fulltext">The qualifying rounds for Wimbledon have officially begun.</p>
+      </div>
+      <div class="photo-card news-card">
+        <img src="photos/tabletennis3.jpg" alt="Tennis 3">
+        <div class="news-overlay">
+          <h3>Top seed out in shocking upset</h3>
+          <span class="news-date">13 Dec 2025</span>
+        </div>
+        <p class="news-fulltext">The top seed was surprisingly eliminated in the first round of the tournament.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="content-block" id="armwrestling">
+    <div class="news-card">
+      <img class="main-photo" src="photos/arm3.jpg" alt="Armwrestling">
+      <div class="news-overlay">
+        <h3>National Championship Highlights</h3>
+        <span class="news-date">15 Dec 2025</span>
+      </div>
+      <p class="news-fulltext">Summary of the National Armwrestling Championship results and highlights.</p>
+    </div>
+
+    <div class="description">
+      <h2>Armwrestling News</h2>
+      <p>Main News about ArmWresling</p>
+    </div>
+    <div class="small-photos">
+      <div class="photo-card news-card">
+        <img src="photos/arm1.png" alt="Armwrestling 1">
+        <div class="news-overlay">
+          <h3>World Championship results released</h3>
+          <span class="news-date">15 Dec 2025</span>
+        </div>
+        <p class="news-fulltext">The official results from the World Championship are now available.</p>
+      </div>
+      <div class="photo-card news-card">
+        <img src="photos/arm2.jpg" alt="Armwrestling 2">
+        <div class="news-overlay">
+          <h3>New techniques trending among pros</h3>
+          <span class="news-date">14 Dec 2025</span>
+        </div>
+        <p class="news-fulltext">Professional armwrestlers are using innovative techniques that are gaining popularity.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Block -->
+  <div id="newsModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <img id="modalImg" src="" alt="News Image">
+      <h2 id="modalTitle">News Title</h2>
+      <p id="modalText">Full news text goes here...</p>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 SportNews. All rights reserved.</p>
+    <p>
+      <a href="#top">Home</a> |
+      <a href="#sports">Contacts</a> |
+      <a href="#news">Social Media</a> |
+      <a href="#shop">Shop</a>
+    </p>
+  </footer>
+
+  <!-- Scroll-to-top button -->
+  <button id="scrollTopBtn">↑ Top</button>
+<script src="Main.js"></script>
+</body>
+</html>
